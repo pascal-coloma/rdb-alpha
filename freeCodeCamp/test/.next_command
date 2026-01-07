@@ -76,3 +76,5 @@ clear
 mkdir website
 ls --color=auto website/
 cd website/
+__vsc_prompt_cmd_original
+ls --color=auto
