@@ -199,3 +199,44 @@ cd ..
 clear
 mkdir client/assets/ fonts
 mkdir client/assets/fonts
+touch roboto-bold.woff client/assets/fonts/
+cd client/assets/fonts/
+ls --color=auto
+cd ..
+ls --color=auto
+cd fonts/
+ls --color=auto
+cd ..
+cd ..
+cd ..
+clear
+touch roboto-bold.woff client/assets/fonts/
+touch roboto-bold.woff client/assets/fonts/
+cd client/assets/fonts/
+ls --color=auto
+touch client/assets/fonts/ roboto-bold.woff
+clear
+find -name roboto
+find -name roboto-bold.woff
+cd ..
+cd ..
+cd ..
+ls --color=auto
+rm roboto-bold.woff
+clear
+ls --color=auto
+clear
+touch roboto-bold.woff ./client/assets/fonts/
+ls --color=auto
+rm roboto-bold.woff
+clear
+touch ./client/assets/fonts/ roboto-bold.woff
+ls --color=auto
+rm roboto-bold.woff
+clear
+touch ./client/assets/fonts roboto-bold.woff
+ls --color=auto
+rm roboto-bold.woff
+touch /client/assets/fonts roboto-bold.woff
+touch $(/client/assets/fonts) roboto-bold.woff
+touch ./client/assets/fonts/roboto-bold.woff
