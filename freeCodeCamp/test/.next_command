@@ -188,3 +188,14 @@ find
 mv CodeRoad.svg client/assets/icons/
 mv freeCodeCamp.svg client/assets/icons/
 find
+mkdir client/assets/ fonts
+cd client/assets/
+ls --color=auto
+mkdir fonts
+ls --color=auto
+rmdir fonts
+cd ..
+cd ..
+clear
+mkdir client/assets/ fonts
+mkdir client/assets/fonts
