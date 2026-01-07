@@ -259,3 +259,4 @@ ls --color=auto
 rm -r fonts
 rm --help
 rm -r fonts
+ls --color=auto
