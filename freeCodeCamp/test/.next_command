@@ -182,3 +182,4 @@ ls --color=auto
 rmdir images
 clear
 ls --color=auto
+mkdir client/assets/icons
