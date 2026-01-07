@@ -242,3 +242,9 @@ touch $(/client/assets/fonts) roboto-bold.woff
 touch ./client/assets/fonts/roboto-bold.woff
 touch ./client/assets/fonts/roboto-light.woff
 find client/assets/fonts/
+touch ./client/assets/fonts/latto-bold.ttf
+ls --color=auto
+rm roboto-bold.woff
+find client/assets/fonts/
+touch ./client/assets/fonts/lato-bold.woff
+touch ./client/assets/fonts/lato-bold.ttf
