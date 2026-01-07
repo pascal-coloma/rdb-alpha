@@ -70,3 +70,5 @@ more index.js
 cd ..
 cd ..
 cd ../..
+clear
+ls --color=auto
