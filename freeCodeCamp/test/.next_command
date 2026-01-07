@@ -171,3 +171,12 @@ rmdir images
 cd images/
 ls --color=auto
 rm background.jpg
+cd ..
+rm images/
+rm -rf images/
+rmdir ima
+rmdir ls
+ls --color=auto
+clear
+ls --color=auto
+rmdir images
