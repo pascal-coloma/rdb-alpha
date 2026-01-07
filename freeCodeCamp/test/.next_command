@@ -88,3 +88,4 @@ ls --color=auto
 ls --color=auto -l
 ls --color=auto -la
 ls --color=auto --help
+ls --color=auto -a
