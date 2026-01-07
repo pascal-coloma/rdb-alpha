@@ -251,3 +251,10 @@ touch ./client/assets/fonts/lato-bold.ttf
 touch ./client/assets/fonts/lato-light.ttf
 find client/assets/fonts/
 find
+ls --color=auto
+rmdir fonts
+rmdir -rf fonts
+rm -rf fonts
+ls --color=auto
+rm -r fonts
+rm --help
