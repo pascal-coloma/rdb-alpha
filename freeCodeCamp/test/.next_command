@@ -85,3 +85,6 @@ ls --color=auto
 touch index.js
 touch .gitignore
 ls --color=auto
+ls --color=auto -l
+ls --color=auto -la
+ls --color=auto --help
