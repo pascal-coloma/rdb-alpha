@@ -180,3 +180,5 @@ ls --color=auto
 clear
 ls --color=auto
 rmdir images
+clear
+ls --color=auto
